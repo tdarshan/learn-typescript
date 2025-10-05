@@ -13,10 +13,24 @@ numCatLives += 1;
 let gameOver = false;
 gameOver = true;
 // gameOver = "true";
-// Type Inference
+// 15. Type Inference
 let x = 27;
 x = 28;
-x = "Twenty Nine";
+// x = "Twenty Nine";
 let isFunny = false;
 isFunny = true;
-isFunny = "asd";
+// isFunny = "asd";
+// 16. The Any Type
+// let thing: any = "hello";
+// thing = 1;
+// thing = false;
+// thing();
+// thing.toUpperCase();
+// 17. Delayed Initialization & Implicit Any
+const movies = ["Arrival", "Kantara", "BOB", "Chaava"];
+let foundMovie;
+for (let movie of movies) {
+    if (movie == "Kantara") {
+        foundMovie = "Kantara";
+    }
+}
